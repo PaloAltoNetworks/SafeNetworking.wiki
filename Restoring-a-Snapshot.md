@@ -41,7 +41,7 @@ POST _snapshot/<location>/<snapshot name>/_restore?<options - if needed>
 #### Example
 To restore just the SafeNetworking indices (this excludes the .kibana index from a full backup), you can specify the indices:
 ```
-PUT /_snapshot/sfn/09feb18/_restore
+POST /_snapshot/sfn/09feb18/_restore
 {
   "indices": "sfn-*, af-details",
   "ignore_unavailable": true,
